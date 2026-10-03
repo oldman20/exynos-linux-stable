@@ -77,3 +77,7 @@ https://github.com/friendlycatt/exynos9810-kernel
 https://github.com/Project-Silicium/Guides
 
 https://github.com/xxPlayground/android-mainline-exynos9810
+
+https://github.com/Project-Silicium/Carbon-Hypervisor
+
+https://github.com/ntdevlabs/exynos9810-woa
