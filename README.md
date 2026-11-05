@@ -81,3 +81,7 @@ https://github.com/xxPlayground/android-mainline-exynos9810
 https://github.com/Project-Silicium/Carbon-Hypervisor
 
 https://github.com/ntdevlabs/exynos9810-woa
+
+https://github.com/backslashxx/KernelSU/releases
+
+https://github.com/maxsteeel/nomount
