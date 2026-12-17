@@ -32,8 +32,6 @@ https://github.com/rd-stuffs/msm-4.14
 
 https://github.com/jaegeuk/f2fs-stable
 
-https://github.com/xxmustafacooTR/KernelManager
-
 https://github.com/TechNoobForSale/Benchmarking-For-Dummies
 
 https://github.com/duhansysl/Bluetooth-Library-Patcher
@@ -55,8 +53,6 @@ https://gist.github.com/P1N2O/b9b2604c58aa4d7486e2fc0d327d23dc
 https://github.com/rd-stuffs/msm-4.14
 
 https://github.com/jaegeuk/f2fs-stable
-
-https://github.com/xxmustafacooTR/KernelManager
 
 https://github.com/TechNoobForSale/Benchmarking-For-Dummies
 
