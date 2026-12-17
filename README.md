@@ -34,8 +34,6 @@ https://github.com/jaegeuk/f2fs-stable
 
 https://github.com/TechNoobForSale/Benchmarking-For-Dummies
 
-https://github.com/duhansysl/Bluetooth-Library-Patcher
-
 https://github.com/kerneltoast/simple_lmk
 
 https://github.com/samsungexynos9810/hardware_samsung_slsi
@@ -55,8 +53,6 @@ https://github.com/rd-stuffs/msm-4.14
 https://github.com/jaegeuk/f2fs-stable
 
 https://github.com/TechNoobForSale/Benchmarking-For-Dummies
-
-https://github.com/duhansysl/Bluetooth-Library-Patcher
 
 https://github.com/kerneltoast/simple_lmk
 
