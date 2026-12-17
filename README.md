@@ -85,3 +85,5 @@ https://github.com/ntdevlabs/exynos9810-woa
 https://github.com/backslashxx/KernelSU/releases
 
 https://github.com/maxsteeel/nomount
+
+```https://github.com/cq61tech/rakuen-9810-kernel```
